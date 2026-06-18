@@ -1,0 +1,6 @@
+{
+  "name": "InnoPharmX",
+  "description": "AI-Powered Drug Repurposing Decision Intelligence Platform. Uses parallel multi-agent analysis (scientific, clinical, regulatory, patent/IP, market, and safety) to evaluate drug repurposing feasibility and deliver explainable Go/Explore/No-Go decisions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
